@@ -106,4 +106,4 @@ $V$ は $t$ = 0.12 ～ 0.17 s で上限 5.76 V に張り付いている（電圧
 
 ---
 
-前の章：[02 Segway の起き上がり軌道（最急降下法）](../02_swingup_steepest_descent/)
+前の章：[02 Segway の起き上がり軌道（最急降下法）](../02_swingup_steepest_descent/)　次の章：[04 Segway の起き上がり（実機実験）](../04_swingup_hardware_experiment/)
