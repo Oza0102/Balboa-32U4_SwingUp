@@ -105,4 +105,4 @@ $$
 
 ---
 
-前の章：[03 Segway の起き上がり軌道（直接法）](../03_swingup_direct_method/)
+前の章：[03 Segway の起き上がり軌道（直接法）](../03_swingup_direct_method/)　次の章：[05 モータのパラメータ同定](../05_identification/)
