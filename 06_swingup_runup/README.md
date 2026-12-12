@@ -196,4 +196,4 @@ $s$ は 05 までの 0.0165 m と異なる。05 の `analyze_floorstart.py` で 
 
 ---
 
-前の章：[05 モータのパラメータ同定](../05_identification/)
+前の章：[05 モータのパラメータ同定](../05_identification/)　次の章：[07 Segway の起き上がり（モデルの精度向上）](../07_swingup_refined_model/)
