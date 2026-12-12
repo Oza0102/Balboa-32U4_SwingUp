@@ -272,4 +272,4 @@ $K_e$ と $V_0$ は求まった。$K_t/R_a$ はカタログ値の半分程度か
 
 ---
 
-前の章：[04 Segway の起き上がり（実機実験）](../04_swingup_hardware_experiment/)
+前の章：[04 Segway の起き上がり（実機実験）](../04_swingup_hardware_experiment/)　次の章：[06 Segway の起き上がり（助走つき）](../06_swingup_runup/)
